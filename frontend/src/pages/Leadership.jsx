@@ -1,11 +1,14 @@
 import React, { useEffect, useRef } from "react";
 import { ArrowRight, Compass, ShieldCheck, Layers, Clock3 } from "lucide-react";
 import founder from "../assets/images/sonu.jpg";
+import seniorSurveyor from "../assets/images/senior-surveyor.jpeg";
 import SEO from "../components/SEO.jsx";
 
 
 const FOUNDER_IMAGE = founder;
 const FOUNDER_IMAGE_ALT = "Sonu Kumar Jaluthria, Owner";
+const SENIOR_SURVEYOR_IMAGE = seniorSurveyor;
+const SENIOR_SURVEYOR_IMAGE_ALT = "Sunil Gupta, Senior Surveyor";
 
 const PRINCIPLES = [
   {
@@ -62,24 +65,24 @@ export default function Leadership() {
       <SEO
         path="/leadership"
         title="Leadership"
-        description="Meet Sonu Kumar Jaluthria, Owner of Avanza Survey & Instruments, and the vision behind dependable surveying and geospatial solutions in Delhi NCR."
-        keywords={["Avanza leadership", "Sonu Kumar Jaluthria", "survey company Delhi owner"]}
+        description="Meet Sonu Kumar Jaluthria, Owner of Avanza Survey & Instruments, and Sunil Gupta, Senior Surveyor — the people behind dependable surveying and geospatial solutions in Delhi NCR."
+        keywords={["Avanza leadership", "Sonu Kumar Jaluthria", "Sunil Gupta senior surveyor", "survey company Delhi owner"]}
       />
 
       {/* Page */}
       <main id="main-content">
         {/* 1. Hero */}
         <section className="border-b border-slate-200 bg-white" aria-labelledby="leadership-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8 mt-30">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12 mt-30">
 
 
-            <div className="flex flex-col-reverse lg:flex-row items-center justify-between lg:gap-20">
+            <div className="flex flex-col lg:flex-row items-center justify-between lg:gap-20">
               {/* Right — text */}
               <div className="order-1 lg:col-span-6 lg:pr-6 xl:col-span-5 xl:pr-2 gap-0">
                 <h1
                   id="leadership-heading"
                   ref={setReveal}
-                  className="reveal reveal-delay-1 font-display mt-5 text-[30px] font-bold leading-[0.95] tracking-[-0.032em] text-[#0B1220] sm:text-[36px] lg:text-[42px] xl:text-[46px]"
+                  className="reveal reveal-delay-1 mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]"
                 >
                   Leadership with a
                   <br />
@@ -88,18 +91,18 @@ export default function Leadership() {
 
                 <div ref={setReveal} className="reveal reveal-delay-1 lg:col-span-8 mt-5">
                   <div className="bg-white">
-                    <p className="max-w-[68ch] text-md leading-[1.75] text-slate-700">
+                    <p className="max-w-[68ch] text-base sm:text-[17px] leading-relaxed text-slate-600">
                       <span className="font-semibold text-[#0B1220]">Sonu Kumar Jaluthria</span> is the Owner of
                       Avanza, driving the company&apos;s focus on dependable surveying, geospatial solutions, and practical field
                       execution. His leadership is grounded in a clear standard: work that is accurate on site and trustworthy in
                       decisions that follow.
                     </p>
-                    <p className="mt-4 max-w-[68ch] text-md leading-[1.75] text-slate-600">
+                    <p className="mt-4 max-w-[68ch] text-base sm:text-[17px] leading-relaxed text-slate-600">
                       That perspective shapes how Avanza operates — from disciplined field practices and careful checks to the
                       choice of technology that genuinely helps in real-world conditions. The emphasis remains on understanding
                       terrain, site challenges, and project requirements before recommending a solution.
                     </p>
-                    <p className="mt-4 max-w-[68ch] text-md leading-[1.75] text-slate-600">
+                    <p className="mt-4 max-w-[68ch] text-base sm:text-[17px] leading-relaxed text-slate-600">
                       Under his direction, Avanza is being built as a dependable partner for construction, infrastructure, mapping,
                       and land development — combining capable people, reliable instruments, and a long-term commitment to service
                       that clients can rely on.
@@ -153,7 +156,7 @@ export default function Leadership() {
                     className="flex items-end justify-between gap-4 bg-white px-4 py-3.5 sm:px-4"
                   >
                     <div>
-                      <div className="font-display text-[14px] font-semibold tracking-tight text-[#0B1220]">Sonu Kumar Jaluthria</div>
+                      <div className="text-base font-semibold text-[#0B1F4B]">Sonu Kumar Jaluthria</div>
                       <div className="text-[12px] font-medium tracking-wide text-slate-500">Owner</div>
                     </div>
                     <span className="hidden font-mono text-[11px] tracking-[0.12em] text-slate-400 sm:inline">AVANZA — 2026</span>
@@ -168,9 +171,78 @@ export default function Leadership() {
         </section>
 
 
+        {/* 2. Senior Surveyor — field leadership, portrait card mirrors the Owner's above */}
+        <section className="bg-[#F8F9FB]" aria-labelledby="senior-surveyor-heading">
+          <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
+            <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-16">
+              {/* Portrait — same card treatment as the Owner's portrait in the hero */}
+              <div className="flex justify-center lg:justify-start">
+                <figure
+                  ref={setReveal}
+                  className="reveal group relative w-full max-w-[400px] border border-slate-200 bg-[#F8F9FB] p-2 sm:p-3"
+                  aria-labelledby="senior-surveyor-caption"
+                >
+                  {/* technical corners */}
+                  <span className="pointer-events-none absolute left-2 top-2 h-3 w-3 border-l border-t border-slate-300" aria-hidden />
+                  <span className="pointer-events-none absolute right-2 top-2 h-3 w-3 border-r border-t border-slate-300" aria-hidden />
+                  <span className="pointer-events-none absolute bottom-2 left-2 h-3 w-3 border-b border-l border-slate-300" aria-hidden />
+                  <span className="pointer-events-none absolute bottom-2 right-2 h-3 w-3 border-b border-r border-slate-300" aria-hidden />
+
+                  <div className="relative overflow-hidden bg-white">
+                    <img
+                      src={SENIOR_SURVEYOR_IMAGE}
+                      alt={SENIOR_SURVEYOR_IMAGE_ALT}
+                      loading="lazy"
+                      decoding="async"
+                      width={958}
+                      height={1214}
+                      className="relative aspect-square w-full h-auto object-cover object-top"
+                    />
+                  </div>
+
+                  <figcaption
+                    id="senior-surveyor-caption"
+                    className="flex items-end justify-between gap-4 bg-white px-4 py-3.5 sm:px-4"
+                  >
+                    <div>
+                      <div className="text-base font-semibold text-[#0B1F4B]">Sunil Gupta</div>
+                      <div className="text-[12px] font-medium tracking-wide text-slate-500">Senior Surveyor</div>
+                    </div>
+                    <span className="hidden font-mono text-[11px] tracking-[0.12em] text-slate-400 sm:inline">AVANZA — 2026</span>
+                  </figcaption>
+                </figure>
+              </div>
+
+              {/* Text */}
+              <div>
+                <h2
+                  id="senior-surveyor-heading"
+                  ref={setReveal}
+                  className="reveal reveal-delay-1 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]"
+                >
+                  Field expertise behind every measurement.
+                </h2>
+                <div ref={setReveal} className="reveal reveal-delay-1 mt-5">
+                  <p className="max-w-[68ch] text-base sm:text-[17px] leading-relaxed text-slate-600">
+                    <span className="font-semibold text-[#0B1220]">Sunil Gupta</span> is Avanza&apos;s Senior Surveyor,
+                    responsible for carrying survey work from plan to ground — deploying instruments on site, recording
+                    measurements carefully, and checking the data before it moves to processing.
+                  </p>
+                  <p className="mt-4 max-w-[68ch] text-base sm:text-[17px] leading-relaxed text-slate-600">
+                    His field-first approach keeps every project grounded in what is actually on site: conditions are
+                    understood first, measurements are verified as they are taken, and issues are flagged early — so the
+                    data Avanza delivers can be trusted for the decisions that follow.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
         {/* 3. Message from the Founder — editorial centerpiece */}
         <section className="border-y border-slate-200 bg-white" aria-labelledby="message-heading">
-          <div className="mx-auto max-w-[1280px] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
 
             <div className="mt-6 ">
 
@@ -185,15 +257,15 @@ export default function Leadership() {
                   </span>
                   <blockquote className="relative">
                     <div className="mt-6 space-y-5">
-                      <p className="font-display  text-xl font-medium leading-[1.6] tracking-[-0.01em] text-[#0B1220] sm:text-[20px] lg:text-[21px]">
+                      <p className="text-base sm:text-[17px] font-medium leading-relaxed text-[#0B1F4B]">
                         At Avanza, our goal is not simply to collect data. It is to provide information that people can trust
                         when making important decisions about their projects.
                       </p>
-                      <p className=" text-md leading-[1.75] text-slate-600">
+                      <p className=" text-base sm:text-[17px] leading-relaxed text-slate-600">
                         Every site has its own conditions, challenges, and requirements, and our responsibility is to understand
                         those realities and deliver accurate, practical solutions.
                       </p>
-                      <p className=" text-md leading-[1.75] text-slate-600">
+                      <p className=" text-base sm:text-[17px] leading-relaxed text-slate-600">
                         We are building Avanza with a long-term vision — combining capable people, reliable technology, and
                         disciplined field practices to create surveying and geospatial services that our clients can depend on.
                       </p>
@@ -201,7 +273,7 @@ export default function Leadership() {
 
                     <footer className="mt-8 flex items-center gap-4 border-t border-slate-200 pt-6">
                       <div>
-                        <div className="font-display text-md font-semibold text-[#0B1220]">Sonu Kumar Jalutria</div>
+                        <div className="text-base sm:text-[17px] font-semibold text-[#0B1F4B]">Sonu Kumar Jalutria</div>
                         <div className="text-sm text-slate-500">Owner, Avanza</div>
                       </div>
                       <span className="ml-auto hidden h-8 w-px bg-slate-200 sm:block" aria-hidden />
@@ -217,7 +289,7 @@ export default function Leadership() {
 
         {/* 4. Leadership Principles */}
         {/* <section className="bg-[#F8F9FB] py-10 sm:py-12 lg:py-14" aria-labelledby="principles-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
             <div ref={setReveal} className="reveal max-w-[640px]">
               <div className="inline-flex items-center gap-2">
                 <span className="h-px w-6 bg-[#D4A017]" aria-hidden />
@@ -275,7 +347,7 @@ export default function Leadership() {
             />
           </div>
 
-          <div className="relative mx-auto max-w-[1280px] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <div className="relative mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
             <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
               <div ref={setReveal} className="reveal lg:col-span-7">
                 <div className="inline-flex items-center gap-2">
@@ -345,7 +417,7 @@ export default function Leadership() {
 
         {/* 6. Closing CTA */}
         <section className="bg-[#F8F9FB] py-10 sm:py-12" aria-labelledby="cta-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
             <div
               ref={setReveal}
               className="reveal relative overflow-hidden border border-slate-200 bg-white px-6 py-8 sm:px-8 sm:py-10 lg:flex lg:items-center lg:justify-between lg:gap-8 lg:px-10"
@@ -356,11 +428,11 @@ export default function Leadership() {
               <div className="max-w-[620px]">
                 <h2
                   id="cta-heading"
-                  className="font-display text-[22px] font-bold leading-tight tracking-tight text-[#0B1220] sm:text-[26px]"
+                  className="text-2xl sm:text-3xl font-bold leading-[1.15] text-[#0B1F4B]"
                 >
                   Built on Precision. Driven by Purpose.
                 </h2>
-                <p className="mt-2 max-w-[58ch] text-[13px] leading-6 text-slate-600">
+                <p className="mt-3 max-w-[58ch] text-base sm:text-[17px] leading-relaxed text-slate-600">
                   Explore how Avanza&apos;s people, technology, and field capabilities come together to support projects across
                   industries.
                 </p>
@@ -369,13 +441,13 @@ export default function Leadership() {
               <div className="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:shrink-0">
                 <a
                   href="/services"
-                  className="inline-flex h-11 items-center justify-center gap-2 bg-[#0B1220] px-6 text-[13px] font-semibold text-white transition hover:bg-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017] focus-visible:ring-offset-2"
+                  className="inline-flex h-11 items-center justify-center gap-2 bg-[#0B1220] px-6 text-sm font-semibold text-white transition hover:bg-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017] focus-visible:ring-offset-2"
                 >
                   Explore Our Services <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
                 <a
                   href="/rental"
-                  className="inline-flex h-11 items-center justify-center gap-2 border border-slate-300 bg-white px-6 text-[13px] font-semibold text-[#0B1220] transition hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017] focus-visible:ring-offset-2"
+                  className="inline-flex h-11 items-center justify-center gap-2 border border-slate-300 bg-white px-6 text-sm font-semibold text-[#0B1F4B] transition hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017] focus-visible:ring-offset-2"
                 >
                   Explore Instruments <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>

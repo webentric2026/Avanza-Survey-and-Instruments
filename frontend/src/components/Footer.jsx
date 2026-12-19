@@ -33,14 +33,14 @@ export default function Footer() {
                 className="h-25 w-auto object-contain brightness-0 invert"
               />
             </Link>
-            <p className="mt-5 text-sm leading-relaxed text-white/60">
+            <p className="mt-5 text-base sm:text-[17px] leading-relaxed text-white/60">
               Precision in Surveying, Excellence in Instruments.
             </p>
           </div>
 
           {/* Quick links */}
           <nav aria-label="Footer navigation">
-            <h3 className="text-xs font-semibold tracking-[0.2em] text-[#D4A017]">
+            <h3 className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
               QUICK LINKS
             </h3>
             <ul className="mt-5 space-y-3">
@@ -59,7 +59,7 @@ export default function Footer() {
 
           {/* Services */}
           <nav aria-label="Footer services">
-            <h3 className="text-xs font-semibold tracking-[0.2em] text-[#D4A017]">
+            <h3 className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
               SERVICES
             </h3>
             <ul className="mt-5 space-y-3">
@@ -78,7 +78,7 @@ export default function Footer() {
 
           {/* Contact + CTA */}
           <div>
-            <h3 className="text-xs font-semibold tracking-[0.2em] text-[#D4A017]">
+            <h3 className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
               GET IN TOUCH
             </h3>
             <ul className="mt-5 space-y-4 text-sm text-white/65">

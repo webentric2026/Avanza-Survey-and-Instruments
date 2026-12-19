@@ -43,7 +43,7 @@ function SectionLabel({ children }) {
   return (
     <div className="inline-flex items-center gap-2">
       <span className="h-[2px] w-6 bg-[#D4A017]" aria-hidden />
-      <span className="text-[11px] font-bold tracking-[0.16em] text-[#D4A017]">{children}</span>
+      <span className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">{children}</span>
     </div>
   );
 }
@@ -137,17 +137,17 @@ export default function Instrument() {
       />
 
       {/* CATEGORIES */}
-      <section className="mx-auto max-w-[1280px] px-4 py-10 sm:px-6 lg:px-8 lg:py-12 mt-20">
+      <section className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-12 lg:py-12 mt-20">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <SectionLabel>EQUIPMENT CATEGORIES</SectionLabel>
             <h2
-              className="mt-2 font-bold leading-none tracking-tight text-[#0B1220] text-3xl sm:text-3xl lg:text-4xl"
+              className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]"
             >
               Surveying Instruments <br /> for Every Project
             </h2>
           </div>
-          <p className="max-w-[520px] text-sm leading-6 text-slate-600">
+          <p className="max-w-[520px] text-base sm:text-[17px] leading-relaxed text-slate-600">
             From precise positioning and measurement to topographic mapping and construction layout, choose equipment suited to the
             demands of your project.
           </p>
@@ -170,8 +170,8 @@ export default function Instrument() {
                 />
               </div>
               <div className="p-4">
-                <div className="text-md sm:text-lg font-semibold leading-tight text-[#0B1220]">{cat.name}</div>
-                <div className="mt-1 line-clamp-2 text-sm leading-5 text-slate-500">{cat.desc}</div>
+                <div className="text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">{cat.name}</div>
+                <div className="mt-2 line-clamp-2 text-base sm:text-[17px] leading-relaxed text-slate-600">{cat.desc}</div>
 
               </div>
             </button>
@@ -181,13 +181,13 @@ export default function Instrument() {
 
       {/* CATALOG */}
       <section id="catalog" className="border-y border-slate-200 bg-white">
-        <div className="mx-auto max-w-[1280px] px-4 py-8 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-5 py-8 sm:px-8 lg:px-12">
           <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
             <div>
-              <h2 className="font-bold tracking-tight text-[#0B1220]" >
+              <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]" >
                 Available Instruments
               </h2>
-              <p className="mt-1 text-[14px] text-slate-600">
+              <p className="mt-4 text-base sm:text-[17px] leading-relaxed text-slate-600">
                 Explore professional surveying equipment available for short-term and long-term rental.{" "}
                 <span className="font-semibold text-[#0B1220]">
                   {filtered.length} instrument{filtered.length !== 1 ? "s" : ""} found
@@ -354,10 +354,10 @@ export default function Instrument() {
               <div className="mx-auto grid h-12 w-12 place-items-center border border-slate-200 bg-[#F8F9FB]">
                 <Search className="h-5 w-5 text-slate-400" />
               </div>
-              <div className="mt-4 font-semibold text-[#0B1220]" style={{ fontFamily: "Instrument Sans, Inter, sans-serif" }}>
+              <div className="mt-4 text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">
                 No instruments match your filters
               </div>
-              <p className="mx-auto mt-1 max-w-md text-[13px] leading-5 text-slate-500">Try adjusting search or clearing filters to see more equipment.</p>
+              <p className="mx-auto mt-2 max-w-md text-base sm:text-[17px] leading-relaxed text-slate-600">Try adjusting search or clearing filters to see more equipment.</p>
               <button onClick={clearFilters} className="mt-4 inline-flex h-9 items-center bg-[#0B1220] px-5 text-[13px] font-semibold text-white">
                 Clear Filters
               </button>
@@ -404,10 +404,10 @@ export default function Instrument() {
                   <div className="text-[11px] font-bold tracking-[0.14em] text-[#D4A017]">
                     {detail.brand.toUpperCase()} • {detail.model}
                   </div>
-                  <h3 className="mt-1 font-bold leading-none tracking-tight text-[#0B1220]" style={{ fontFamily: "Instrument Sans, Inter, sans-serif", fontSize: "24px" }}>
+                  <h3 className="mt-3 text-2xl sm:text-3xl font-bold leading-tight text-[#0B1F4B]">
                     {detail.name}
                   </h3>
-                  <p className="mt-2 text-[13px] leading-5 text-slate-600">{detail.desc}</p>
+                  <p className="mt-3 text-base sm:text-[17px] leading-relaxed text-slate-600">{detail.desc}</p>
 
                   <div className="mt-4 flex flex-wrap gap-2">
                     <Badge tone={detail.availability === "Available" ? "available" : detail.availability === "Limited" ? "limited" : "request"}>

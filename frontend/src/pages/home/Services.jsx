@@ -38,7 +38,7 @@ export default function Services() {
     <section
       id="services"
       aria-labelledby="services-heading"
-      className="relative bg-[#FAFAF9] py-10"
+      className="relative bg-[#FAFAF9] py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* Section Header */}
@@ -54,12 +54,12 @@ export default function Services() {
           </p>
           <h2
             id="services-heading"
-            className="mt-4 text-3xl sm:text-4xl lg:text-[44px] font-bold leading-[1.15] text-[#1A1A1A] "
+            className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]"
           >
             ACCURATE DATA. PRECISE SURVEYING. RELIABLE RESULTS.
           </h2>
 
-          <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-500">
+          <p className="mt-5 text-base sm:text-[17px] leading-relaxed text-slate-600">
             Avanza Survey & Instruments delivers professional surveying and geospatial
             solutions, combining advanced technology with precise fieldwork to provide
             dependable data for planning, development, and engineering projects.

@@ -25,21 +25,21 @@ export default function Blog() {
       />
       <main className="bg-[#F7F7F8] mt-20">
         {/* Header */}
-        <section className="mx-auto max-w-[1280px] px-4 pt-10 sm:px-6 lg:px-8 lg:pt-14">
+        <section className="mx-auto max-w-7xl px-5 pt-10 sm:px-8 lg:px-12 lg:pt-14">
           <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
             KNOWLEDGE HUB
           </p>
-          <h1 className="mt-4 max-w-3xl text-4xl font-bold tracking-tight text-[#202B4A] sm:text-5xl">
+          <h1 className="mt-4 max-w-3xl text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">
             Surveying guides, explained simply.
           </h1>
-          <p className="mt-3 max-w-[680px] text-md leading-6 text-[#5A5A5A]">
+          <p className="mt-5 max-w-[680px] text-base sm:text-[17px] leading-relaxed text-slate-600">
             Practical answers on land surveys, DGPS, drones, costs and equipment —
             written by survey professionals for project owners, engineers and contractors.
           </p>
         </section>
 
         {/* Featured post */}
-        <section className="mx-auto max-w-[1280px] px-4 pt-8 sm:px-6 lg:px-8">
+        <section className="mx-auto max-w-7xl px-5 pt-8 sm:px-8 lg:px-12">
           <Link
             to={`/blog/${featured.slug}`}
             className="group grid overflow-hidden border border-[#E6E6E9] bg-white md:grid-cols-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017]"
@@ -53,14 +53,14 @@ export default function Blog() {
               />
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-10">
-              <div className="flex items-center gap-3 text-[11px] font-bold tracking-[0.14em] text-[#D4A017]">
+              <div className="flex items-center gap-3 text-xs font-bold tracking-[0.14em] text-[#D4A017]">
                 <span className="border border-[#D4A017] px-2 py-1">{featured.category.toUpperCase()}</span>
                 <span className="font-medium tracking-normal text-[#8A8A8A]">FEATURED</span>
               </div>
-              <h2 className="mt-4 text-2xl font-bold leading-tight text-[#202B4A] group-hover:text-[#0B1F4B] sm:text-3xl">
+              <h2 className="mt-4 text-2xl sm:text-3xl font-bold leading-tight text-[#0B1F4B]">
                 {featured.title}
               </h2>
-              <p className="mt-3 text-sm leading-6 text-[#6A6A6A]">{featured.excerpt}</p>
+              <p className="mt-3 text-base sm:text-[17px] leading-relaxed text-slate-600">{featured.excerpt}</p>
               <PostMeta post={featured} light={false} />
               <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#202B4A] group-hover:text-[#8A7A3A]">
                 Read article <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden />
@@ -70,7 +70,7 @@ export default function Blog() {
         </section>
 
         {/* Grid */}
-        <section className="mx-auto max-w-[1280px] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <section className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((post) => (
               <Link
@@ -87,13 +87,13 @@ export default function Blog() {
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-5">
-                  <span className="w-fit border border-[#E6E6E9] bg-[#F7F7F8] px-2 py-1 text-[10px] font-bold tracking-[0.14em] text-[#8A7A3A]">
+                  <span className="w-fit border border-[#E6E6E9] bg-[#F7F7F8] px-2 py-1 text-xs font-bold tracking-[0.14em] text-[#8A7A3A]">
                     {post.category.toUpperCase()}
                   </span>
-                  <h2 className="mt-3 text-lg font-bold leading-snug text-[#202B4A]">
+                  <h2 className="mt-3 text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">
                     {post.title}
                   </h2>
-                  <p className="mt-2 line-clamp-3 text-sm leading-6 text-[#6A6A6A]">
+                  <p className="mt-2 line-clamp-3 text-base sm:text-[17px] leading-relaxed text-slate-600">
                     {post.excerpt}
                   </p>
                   <div className="mt-auto pt-4">
@@ -112,17 +112,17 @@ export default function Blog() {
           <div className="relative mt-12 overflow-hidden border border-[#202B4A] bg-[#202B4A] px-6 py-8 sm:px-8 sm:py-10 lg:flex lg:items-center lg:justify-between lg:gap-8">
             <span className="pointer-events-none absolute left-0 top-0 h-full w-1 bg-[#D9A515]" aria-hidden />
             <div>
-              <h2 className="text-[20px] font-bold tracking-tight text-white sm:text-[22px]">
+              <h2 className="text-2xl sm:text-3xl font-bold leading-[1.15] text-white">
                 Have a surveying question not covered here?
               </h2>
-              <p className="mt-2 max-w-[520px] text-[12.5px] leading-6 text-white/70">
+              <p className="mt-3 max-w-[520px] text-base sm:text-[17px] leading-relaxed text-white/70">
                 Tell us about your project and our survey professionals will guide you to the right solution.
               </p>
             </div>
             <div className="mt-6 flex lg:mt-0 lg:shrink-0">
               <Link
                 to="/contact"
-                className="inline-flex h-11 items-center justify-center gap-2 bg-[#D9A515] px-6 text-[13px] font-bold tracking-wide text-[#202B4A] hover:bg-[#C99A12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="inline-flex h-11 items-center justify-center gap-2 bg-[#D9A515] px-6 text-sm font-bold tracking-wide text-[#202B4A] hover:bg-[#C99A12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
                 Ask Our Team <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>

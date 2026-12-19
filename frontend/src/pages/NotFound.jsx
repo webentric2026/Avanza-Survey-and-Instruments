@@ -25,11 +25,11 @@ export default function NotFound() {
           <span className="mx-auto grid h-14 w-14 place-items-center rounded-full border border-[#E6E6E9] bg-white text-[#8A7A3A]">
             <Compass className="h-6 w-6" aria-hidden />
           </span>
-          <p className="mt-6 font-mono text-sm tracking-[0.25em] text-[#D4A017]">404</p>
-          <h1 className="mt-3 text-4xl font-bold tracking-tight text-[#202B4A] sm:text-5xl">
+          <p className="mt-6 text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">404</p>
+          <h1 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">
             This point isn't on our map.
           </h1>
-          <p className="mx-auto mt-4 max-w-[520px] text-md leading-6 text-[#5A5A5A]">
+          <p className="mx-auto mt-5 max-w-[520px] text-base sm:text-[17px] leading-relaxed text-slate-600">
             The page you're looking for has moved or never existed. Here are some
             useful places to continue from:
           </p>

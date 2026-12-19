@@ -1,5 +1,5 @@
 // src/components/equipment/EquipmentShowcase.jsx
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function EquipmentShowcase({ item, isActive }) {
   return (
@@ -33,19 +33,19 @@ export default function EquipmentShowcase({ item, isActive }) {
         ].join(" ")}
         style={{ transitionDelay: isActive ? "120ms" : "0ms" }}
       >
-        <p className="text-sm font-medium tracking-[0.2em] text-[#D4A017]">
+        <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
           {item.number} / 06
         </p>
 
-        <h3 className="mt-4 text-2xl sm:text-3xl lg:text-[2.25rem] font-bold leading-tight text-[#0B1F4B]">
+        <h3 className="mt-4 text-2xl sm:text-3xl font-bold leading-tight text-[#0B1F4B]">
           {item.title}
         </h3>
 
-        <p className="mt-2 text-xs font-semibold tracking-[0.15em] text-slate-400">
+        <p className="mt-2 text-xs sm:text-sm font-semibold tracking-[0.25em] text-slate-400">
           {item.category.toUpperCase()}
         </p>
 
-        <p className="mt-5 max-w-md text-base leading-relaxed text-slate-600">
+        <p className="mt-5 max-w-md text-base sm:text-[17px] leading-relaxed text-slate-600">
           {item.description}
         </p>
 

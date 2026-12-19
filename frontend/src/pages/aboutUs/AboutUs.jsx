@@ -98,8 +98,8 @@ function CompanyIntro() {
                     {companyIntro.stats.map((stat, i) => (
                         <Reveal key={stat.number} inView={inView} delay={250 + i * 100}>
                             <p className="font-mono text-sm text-[#D4A017]">{stat.number}</p>
-                            <h3 className="mt-2 text-lg sm:text-xl font-semibold text-[#0B1F4B]">{stat.title}</h3>
-                            <p className="mt-1.5 text-sm text-slate-500">{stat.description}</p>
+                            <h3 className="mt-2 text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">{stat.title}</h3>
+                            <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600">{stat.description}</p>
                         </Reveal>
                     ))}
                 </div>
@@ -124,16 +124,16 @@ function OurStory() {
                     <Reveal as="p" inView={inView} className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
                         OUR STORY
                     </Reveal>
-                    <Reveal as="h2" inView={inView} delay={120} className="mt-4 text-3xl sm:text-4xl font-bold leading-[1.15] text-white">
+                    <Reveal as="h2" inView={inView} delay={120} className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-white">
                         {ourStory.heading}
                     </Reveal>
-                    <Reveal as="p" inView={inView} delay={220} className="mt-5 text-base leading-relaxed text-white/75">
+                    <Reveal as="p" inView={inView} delay={220} className="mt-5 text-base sm:text-[17px] leading-relaxed text-white/75">
                         {ourStory.text}
                     </Reveal>
                     <Reveal as="div" inView={inView} delay={340} className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
                         {ourStory.milestones.map((label, i) => (
                             <div key={label} className="flex items-center gap-3">
-                                <span className="text-md font-medium text-white/80">{label}</span>
+                                <span className="text-base sm:text-[17px] font-medium text-white/80">{label}</span>
                                 {i < ourStory.milestones.length - 1 && (
                                     <span className="h-px w-8 bg-[#D4A017]/60" aria-hidden="true" />
                                 )}
@@ -168,8 +168,8 @@ function OurApproach() {
                             <div className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#0B1F4B] bg-white font-mono text-sm font-semibold text-[#0B1F4B]">
                                 {step.number}
                             </div>
-                            <h3 className="mt-5 text-lg sm:text-xl font-semibold text-[#0B1F4B]">{step.title}</h3>
-                            <p className="mt-2 text-sm sm:text-[15px] leading-relaxed text-slate-500 max-w-xs">{step.description}</p>
+                            <h3 className="mt-5 text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">{step.title}</h3>
+                            <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600 max-w-xs">{step.description}</p>
                         </Reveal>
                     ))}
                 </div>
@@ -189,7 +189,7 @@ function TechnologyEquipment() {
                     <div className="max-w-2xl">
                         <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">TECHNOLOGY</p>
                         <h2 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">{technology.heading}</h2>
-                        <p className="mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-slate-600">{technology.text}</p>
+                        <p className="mt-5 max-w-xl text-base sm:text-[17px] leading-relaxed text-slate-600">{technology.text}</p>
                     </div>
                     <Link
                         to="/rental"
@@ -210,7 +210,7 @@ function TechnologyEquipment() {
                                 className={`absolute inset-0 h-full w-full object-cover transition-transform duration-700 ${EASE} group-hover:scale-110`}
                             />
                             <div className="absolute inset-0 bg-black/50 transition-colors duration-300 group-hover:bg-black/35" />
-                            <p className="absolute bottom-3 left-3 right-3 text-sm font-semibold text-white leading-snug">{item.title}</p>
+                            <p className="absolute bottom-3 left-3 right-3 text-base sm:text-[17px] font-semibold leading-snug text-white">{item.title}</p>
                         </Reveal>
                     ))}
                 </div>
@@ -290,8 +290,8 @@ function IndustriesSlider() {
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
                                 <div className="relative z-10 flex h-full flex-col justify-end p-6 ">
-                                    <h3 className="text-xl font-semibold text-white">{industry.title}</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-white/80">{industry.description}</p>
+                                    <h3 className="text-xl sm:text-[22px] font-semibold leading-snug text-white">{industry.title}</h3>
+                                    <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-white/80">{industry.description}</p>
                                     <Link
                                         to="/services"
                                         className="mt-4 inline-flex w-fit items-center gap-2 text-sm font-medium text-white hover:text-[#D4A017] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017] rounded-sm"
@@ -332,7 +332,7 @@ function QualityAccuracy() {
                 <div className="max-w-2xl">
                     <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">QUALITY & ACCURACY</p>
                     <h2 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">{quality.heading}</h2>
-                    <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-600">{quality.text}</p>
+                    <p className="mt-5 text-base sm:text-[17px] leading-relaxed text-slate-600">{quality.text}</p>
                 </div>
 
                 <div className="mt-14 flex flex-wrap items-center gap-3 sm:gap-4">
@@ -371,9 +371,9 @@ function VisionMission() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
                     {visionMission.map((card, i) => (
                         <Reveal key={card.label} inView={inView} delay={i * 140} className="border border-slate-200 bg-[#FAFAF9] p-8 sm:p-10 lg:p-12">
-                            <p className="text-2xl md:text-3xl font-semibold tracking-[0.25em] text-[#D4A017]">{card.label}</p>
+                            <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">{card.label}</p>
 
-                            <p className="mt-5 text-base leading-relaxed text-slate-600">{card.text}</p>
+                            <p className="mt-5 text-base sm:text-[17px] leading-relaxed text-slate-600">{card.text}</p>
                         </Reveal>
                     ))}
                 </div>

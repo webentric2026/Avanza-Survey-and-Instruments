@@ -160,10 +160,11 @@ export default function Services() {
 
         {/* SERVICES OVERVIEW */}
         <section className="bg-[#F7F7F8] py-8 sm:py-10 lg:py-12 mt-20" aria-labelledby="services-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
             <div ref={setReveal} className="reveal max-w-[720px]">
-              <h2 id="services-heading" className="font-display text-4xl font-bold tracking-tight text-[#202B4A] ">Surveying & Geospatial Services</h2>
-              <p className="mt-2 text-md leading-6 text-[#5A5A5A]">
+              <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">WHAT WE DO</p>
+              <h2 id="services-heading" className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">Surveying & Geospatial Services</h2>
+              <p className="mt-5 text-base sm:text-[17px] leading-relaxed text-slate-600">
                 Avanza provides accurate field data, mapping, and surveying solutions for construction, infrastructure, land development, and other projects — combining modern instruments with practical field experience to deliver results you can rely on.
               </p>
             </div>
@@ -179,8 +180,8 @@ export default function Services() {
                   <span className="grid h-9 w-9 place-items-center border border-[#E6E6E9] bg-white text-[#202B4A]">
                     <s.icon className="h-4 w-4" aria-hidden />
                   </span>
-                  <h3 className="mt-4 text-lg font-bold leading-tight text-[#202B4A]">{s.title}</h3>
-                  <p className="mt-2 text-sm leading-[1.65] text-[#6A6A6A]">{s.desc}</p>
+                  <h3 className="mt-4 text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">{s.title}</h3>
+                  <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600">{s.desc}</p>
 
                 </div>
               ))}
@@ -190,9 +191,10 @@ export default function Services() {
 
         {/* INDUSTRIES WE SERVE */}
         <section className="bg-[#F7F7F8] py-8 sm:py-10 lg:py-12" aria-labelledby="industries-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-            <div ref={setReveal} className="reveal flex items-end justify-between gap-4">
-              <h2 id="industries-heading" className="font-display text-4xl font-bold tracking-tight text-[#202B4A] ">Industries We Serve</h2>
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+            <div ref={setReveal} className="reveal max-w-2xl">
+              <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">INDUSTRIES WE SERVE</p>
+              <h2 id="industries-heading" className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">Industries We Serve</h2>
 
             </div>
             <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -205,11 +207,11 @@ export default function Services() {
                   <span className="grid h-8 w-8 shrink-0 place-items-center border border-[#E6E6E9] bg-[#F7F7F8] text-[#202B4A] group-hover:border-[#D9A515] group-hover:text-[#202B4A]">
                     <ind.icon className="h-4 w-4" aria-hidden />
                   </span>
-                  <span className="text-[12.5px] font-semibold leading-tight text-[#202B4A]">{ind.label}</span>
+                  <span className="text-base sm:text-[17px] font-semibold leading-snug text-[#0B1F4B]">{ind.label}</span>
                 </div>
               ))}
             </div>
-            <a href="/about" className="mt-4 inline-flex items-center gap-1 text-[12px] font-semibold text-[#202B4A] hover:text-[#D9A515] sm:hidden">
+            <a href="/about" className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[#0B1F4B] hover:text-[#D4A017] sm:hidden">
               View all industries <ArrowRight className="h-3.5 w-3.5" aria-hidden />
             </a>
           </div>
@@ -217,11 +219,12 @@ export default function Services() {
 
         {/* EQUIPMENT & TECHNOLOGY */}
         <section className="border-y border-[#E6E6E9] bg-white py-8 sm:py-10 lg:py-12" aria-labelledby="equipment-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
             <div className="grid gap-8 lg:grid-cols-12 lg:gap-8">
               <div ref={setReveal} className="reveal lg:col-span-7">
-                <h2 id="equipment-heading" className="font-display text-4xl font-bold tracking-tight text-[#202B4A] ">Powered by the Right Technology</h2>
-                <p className="mt-3 max-w-[620px] text-sm leading-6 text-[#5A5A5A]">
+                <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">EQUIPMENT & TECHNOLOGY</p>
+                <h2 id="equipment-heading" className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">Powered by the Right Technology</h2>
+                <p className="mt-5 max-w-[620px] text-base sm:text-[17px] leading-relaxed text-slate-600">
                   From total stations and DGPS equipment to drones and precision surveying accessories, Avanza combines modern instruments with practical field expertise.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-2">
@@ -231,7 +234,7 @@ export default function Services() {
                     </span>
                   ))}
                 </div>
-                <a href="/rental" className="mt-6 inline-flex h-12 items-center gap-2 border border-[#202B4A] bg-white px-5 text-md font-semibold text-[#202B4A] hover:bg-[#F7F7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9A515] focus-visible:ring-offset-2">
+                <a href="/rental" className="mt-6 inline-flex h-12 items-center gap-2 border border-[#202B4A] bg-white px-5 text-sm font-semibold text-[#0B1F4B] hover:bg-[#F7F7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9A515] focus-visible:ring-offset-2">
                   Explore Our Instruments <ArrowRight className="h-3.5 w-3.5" aria-hidden />
                 </a>
               </div>
@@ -247,7 +250,7 @@ export default function Services() {
                     className="h-[260px] w-full object-cover sm:h-[300px]"
                   />
                 </div>
-                <p className="mt-2 text-[11px] leading-4 text-[#8A8A8A]">Modern instruments, maintained for dependable field performance.</p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-500">Modern instruments, maintained for dependable field performance.</p>
               </div>
             </div>
           </div>
@@ -255,18 +258,18 @@ export default function Services() {
 
         {/* CTA */}
         <section className="bg-[#F7F7F8] py-8 sm:py-10" aria-labelledby="cta-heading">
-          <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
             <div ref={setReveal} className="reveal relative overflow-hidden border border-[#202B4A] bg-[#202B4A] px-6 py-8 sm:px-8 sm:py-10 lg:flex lg:items-center lg:justify-between lg:gap-8">
               <span className="pointer-events-none absolute left-0 top-0 h-full w-1 bg-[#D9A515]" aria-hidden />
               <div>
-                <h2 id="cta-heading" className="font-display text-[20px] font-bold tracking-tight text-white sm:text-[22px]">Have a Surveying Requirement?</h2>
-                <p className="mt-2 max-w-[520px] text-[12.5px] leading-6 text-white/70">Tell us about your project and our team will help you identify the right surveying solution.</p>
+                <h2 id="cta-heading" className="text-2xl sm:text-3xl font-bold leading-[1.15] text-white">Have a Surveying Requirement?</h2>
+                <p className="mt-3 max-w-[520px] text-base sm:text-[17px] leading-relaxed text-white/70">Tell us about your project and our team will help you identify the right surveying solution.</p>
               </div>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:shrink-0">
-                <a href="/contact" className="inline-flex h-10 items-center justify-center gap-2 bg-[#D9A515] px-6 text-[12.5px] font-bold tracking-wide text-[#202B4A] hover:bg-[#C99A12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#202B4A]">
+                <a href="/contact" className="inline-flex h-10 items-center justify-center gap-2 bg-[#D9A515] px-6 text-sm font-bold tracking-wide text-[#202B4A] hover:bg-[#C99A12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#202B4A]">
                   Contact Avanza <ArrowRight className="h-3.5 w-3.5" aria-hidden />
                 </a>
-                <a href={`tel:${phoneTel}`} className="inline-flex h-10 items-center justify-center gap-2 border border-white/20 bg-transparent px-6 text-[12.5px] font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#202B4A]">
+                <a href={`tel:${phoneTel}`} className="inline-flex h-10 items-center justify-center gap-2 border border-white/20 bg-transparent px-6 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#202B4A]">
                   <Phone className="h-3.5 w-3.5" aria-hidden /> Call Us
                 </a>
               </div>

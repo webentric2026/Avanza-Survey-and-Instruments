@@ -109,7 +109,7 @@ export default function Contact() {
       />
       <main>
         {/* subtle page container */}
-        <div className="mx-auto max-w-[1280px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+        <div className="mx-auto max-w-7xl px-5 py-6 sm:px-8 lg:px-12 lg:py-8">
           {/* Top bar — AVANZA */}
           <div className="mb-6 flex items-center gap-2 sm:mb-8">
             <span className="grid h-5 w-5 place-items-center text-[#D4A017]" aria-hidden>
@@ -120,14 +120,14 @@ export default function Contact() {
                 <path d="M12 13.5V21" strokeLinecap="round" />
               </svg>
             </span>
-            <span className="text-[11px] font-bold tracking-[0.18em] text-[#D4A017]">AVANZA</span>
+            <span className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">AVANZA</span>
           </div>
 
           <div className="grid gap-6 lg:grid-cols-12 lg:gap-8">
             {/* LEFT */}
             <div className="lg:col-span-7 xl:col-span-7">
-              <h1 className="text-[40px] font-extrabold leading-none tracking-[-0.03em] text-[#162033] sm:text-[48px]">Contact Us</h1>
-              <p className="mt-3 max-w-[520px] text-md leading-5 text-[#5B6B7E]">
+              <h1 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">Contact Us</h1>
+              <p className="mt-5 max-w-[520px] text-base sm:text-[17px] leading-relaxed text-slate-600">
                 We&apos;re here to help. Reach out to us for any inquiries, project discussions, or support.
               </p>
 
@@ -142,8 +142,8 @@ export default function Contact() {
                     <Phone className="h-5 w-5 fill-white" aria-hidden />
                   </span>
                   <span>
-                    <span className="block text-sm font-bold leading-none text-[#162033]">Call Us</span>
-                    <span className="block pt-0.5 text-md font-medium text-[#5B6B7E]">{CONTACT_INFO.phoneDisplay}</span>
+                    <span className="block text-base font-bold leading-snug text-[#0B1F4B]">Call Us</span>
+                    <span className="block pt-1 text-base sm:text-[17px] leading-relaxed text-slate-600 font-medium">{CONTACT_INFO.phoneDisplay}</span>
                   </span>
                 </a>
 
@@ -158,8 +158,8 @@ export default function Contact() {
                     <MessageCircle className="h-5 w-5 fill-white" aria-hidden />
                   </span>
                   <span>
-                    <span className="block text-sm font-bold leading-none text-[#162033]">WhatsApp</span>
-                    <span className="block pt-0.5 text-md font-medium text-[#5B6B7E]">Chat with us on WhatsApp</span>
+                    <span className="block text-base font-bold leading-snug text-[#0B1F4B]">WhatsApp</span>
+                    <span className="block pt-1 text-base sm:text-[17px] leading-relaxed text-slate-600 font-medium">Chat with us on WhatsApp</span>
                   </span>
                 </a>
 
@@ -172,8 +172,8 @@ export default function Contact() {
                     <Mail className="h-5 w-5" aria-hidden />
                   </span>
                   <span>
-                    <span className="block text-sm font-bold leading-none text-[#162033]">Email Us</span>
-                    <span className="block pt-0.5 text-md font-medium text-[#5B6B7E]">{CONTACT_INFO.email}</span>
+                    <span className="block text-base font-bold leading-snug text-[#0B1F4B]">Email Us</span>
+                    <span className="block pt-1 text-base sm:text-[17px] leading-relaxed text-slate-600 font-medium">{CONTACT_INFO.email}</span>
                   </span>
                 </a>
 
@@ -183,8 +183,8 @@ export default function Contact() {
                     <MapPin className="h-5 w-5 fill-white" aria-hidden />
                   </span>
                   <span>
-                    <span className="block text-sm font-bold leading-none text-[#162033]">Office</span>
-                    <span className="block pt-1 text-md font-medium text-[#5B6B7E]">
+                    <span className="block text-base font-bold leading-snug text-[#0B1F4B]">Office</span>
+                    <span className="block pt-1 text-base sm:text-[17px] leading-relaxed text-slate-600 font-medium">
                       {CONTACT_INFO.office.name}
                       <br />
                       {CONTACT_INFO.office.line1}
@@ -198,21 +198,21 @@ export default function Contact() {
               {/* bottom 3 columns */}
               <div className="mt-8 grid gap-6 border-t border-[#E2E8F0] pt-6 sm:grid-cols-3">
                 <div>
-                  <h3 className="text-md font-bold tracking-tight text-[#162033]">Customer Support</h3>
-                  <p className="mt-2 text-sm leading-[1.65] text-[#6B7A8D]">
+                  <h3 className="text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">Customer Support</h3>
+                  <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600">
                     Our support team is available around the clock to address any concerns or queries you may have.
                   </p>
                 </div>
                 <div>
-                  <h3 className="text-md font-bold tracking-tight text-[#162033]">Feedback and Suggestions</h3>
-                  <p className="mt-2 text-sm leading-[1.65] text-[#6B7A8D]">
+                  <h3 className="text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">Feedback and Suggestions</h3>
+                  <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600">
                     We value your feedback and are continuously working to improve Avanza. Your input is crucial in shaping the
                     future of our services.
                   </p>
                 </div>
                 <div>
-                  <h3 className="text-md font-bold tracking-tight text-[#162033]">Media Inquiries</h3>
-                  <p className="mt-2 text-sm leading-[1.65] text-[#6B7A8D]">
+                  <h3 className="text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">Media Inquiries</h3>
+                  <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600">
                     For media-related questions or press inquiries, please contact us at{" "}
                     <a href={`mailto:${CONTACT_INFO.mediaEmail}`} className="font-medium text-[#D4A017] hover:underline">
                       {CONTACT_INFO.mediaEmail}
@@ -226,8 +226,8 @@ export default function Contact() {
             {/* RIGHT — Form card */}
             <div className="lg:col-span-5 xl:col-span-5">
               <div className="rounded-[4px] bg-white p-6 shadow-[0_8px_30px_rgba(22,32,51,0.08)] sm:p-7">
-                <h2 className="text-3xl font-bold tracking-tight text-[#162033]">Get in Touch</h2>
-                <p className="mt-1 text-lg text-[#6B7A8D]">You can reach us anytime</p>
+                <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">Get in Touch</h2>
+                <p className="mt-3 text-base sm:text-[17px] leading-relaxed text-slate-600">You can reach us anytime</p>
 
                 <form onSubmit={onSubmit} noValidate className="mt-5">
                   {/* honeypot */}

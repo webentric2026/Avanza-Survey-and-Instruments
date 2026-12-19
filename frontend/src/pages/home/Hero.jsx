@@ -161,7 +161,7 @@ export default function Hero() {
             <p
               key={current.id + "-cat"}
               className={[
-                "text-[11px] sm:text-xs font-semibold tracking-[0.2em] text-white/70 truncate will-change-[opacity,transform]",
+                "text-xs sm:text-sm font-semibold tracking-[0.25em] text-white/70 truncate will-change-[opacity,transform]",
                 prefersReducedMotion
                   ? "opacity-100 translate-y-0"
                   : "animate-[heroFadeUp_800ms_cubic-bezier(0.22,1,0.36,1)_forwards]",
@@ -262,7 +262,7 @@ function SlideContent({ slide, reduced }) {
       <h1
         className={[
           "mt-4 font-bold leading-[1.08] text-white will-change-[opacity,transform]",
-          "text-4xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-7xl",
+          "text-4xl sm:text-5xl lg:text-6xl",
           reduced
             ? "opacity-100 translate-y-0"
             : "animate-[heroFadeUp_950ms_cubic-bezier(0.22,1,0.36,1)_forwards]",
@@ -274,7 +274,7 @@ function SlideContent({ slide, reduced }) {
 
       <p
         className={[
-          "mt-4 sm:mt-5 max-w-md sm:max-w-lg text-md leading-relaxed text-white/80 will-change-[opacity,transform]",
+          "mt-4 sm:mt-5 max-w-md sm:max-w-lg text-base sm:text-[17px] leading-relaxed text-white/80 will-change-[opacity,transform]",
           reduced
             ? "opacity-100 translate-y-0"
             : "animate-[heroFadeUp_950ms_cubic-bezier(0.22,1,0.36,1)_forwards]",

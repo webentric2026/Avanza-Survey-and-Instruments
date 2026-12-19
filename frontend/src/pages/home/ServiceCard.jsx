@@ -30,11 +30,11 @@ export default function ServiceCard({ service, index }) {
           </span>
         </div>
 
-        <h3 className="mt-6 text-xl sm:text-[22px] font-semibold text-[#1A1A1A] leading-snug">
+        <h3 className="mt-6 text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">
           {service.title}
         </h3>
 
-        <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-slate-500">
+        <p className="mt-3 text-base sm:text-[17px] leading-relaxed text-slate-600">
           {service.description}
         </p>
       </div>

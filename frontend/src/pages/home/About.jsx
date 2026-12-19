@@ -16,15 +16,15 @@ export default function About() {
       <TopographicLines inView={inView} />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-stretch">
           {/* Image — stacks above content on mobile, left column on desktop */}
           <div
             className={[
-              "relative order-1 lg:order-none transition-all duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
+              "relative flex order-1 lg:order-none transition-all duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
               inView ? "opacity-100 translate-y-0 lg:translate-x-0" : "opacity-0 translate-y-8 lg:-translate-x-6",
             ].join(" ")}
           >
-            <div className="relative aspect-[4/5] sm:aspect-[16/12] lg:aspect-[4/5] w-full overflow-hidden bg-[#0B1F4B]">
+            <div className="relative aspect-[4/5] sm:aspect-[16/12] lg:aspect-auto lg:flex-1 lg:min-h-[400px] w-full overflow-hidden bg-[#0B1F4B]">
               <img
                 src={about}
                 alt="Surveyor operating a total station on a project site"
@@ -40,7 +40,7 @@ export default function About() {
           </div>
 
           {/* Content */}
-          <div className="order-2 lg:order-none">
+          <div className="order-2 lg:order-none flex flex-col justify-center">
             <p
               className={[
                 "text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017] transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]",

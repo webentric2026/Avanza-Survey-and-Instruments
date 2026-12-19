@@ -169,21 +169,21 @@ export default function IndustrySlider() {
       ref={sectionRef}
       id="industries"
       aria-labelledby="industries-heading"
-      className="overflow-hidden bg-[#F7F5F2] py-20 sm:py-24 lg:py-28"
+      className="overflow-hidden bg-[#F7F5F2] py-14 sm:py-16 lg:py-16"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
             <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
               INDUSTRIES WE SERVE
             </p>
             <h2
               id="industries-heading"
-              className="mt-4 text-3xl sm:text-4xl lg:text-[44px] font-bold leading-[1.15] text-[#0B1F4B]"
+              className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]"
             >
               Precision that supports every stage of development.
             </h2>
-            <p className="mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-slate-600">
+            <p className="mt-5 max-w-xl text-base sm:text-[17px] leading-relaxed text-slate-600">
               Our surveying and geospatial solutions provide accurate spatial data for projects across construction, infrastructure, land development, transportation, and more.
             </p>
           </div>
@@ -193,7 +193,7 @@ export default function IndustrySlider() {
               type="button"
               onClick={() => prev(true)}
               aria-label="Previous industry"
-              className="inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center border border-slate-300 text-[#0B1F4B] transition-all duration-300 hover:border-[#0B1F4B] hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017]"
+              className="inline-flex h-11 w-11 items-center justify-center border border-slate-300 text-[#0B1F4B] transition-all duration-300 hover:border-[#0B1F4B] hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017]"
             >
               <ChevronLeft className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -201,7 +201,7 @@ export default function IndustrySlider() {
               type="button"
               onClick={() => next(true)}
               aria-label="Next industry"
-              className="inline-flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center border border-slate-300 text-[#0B1F4B] transition-all duration-300 hover:border-[#0B1F4B] hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017]"
+              className="inline-flex h-11 w-11 items-center justify-center border border-slate-300 text-[#0B1F4B] transition-all duration-300 hover:border-[#0B1F4B] hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A017]"
             >
               <ChevronRight className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -210,7 +210,7 @@ export default function IndustrySlider() {
       </div>
 
       <div
-        className="mt-12 lg:mt-14"
+        className="mt-8 lg:mt-10"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
@@ -223,13 +223,13 @@ export default function IndustrySlider() {
           onKeyDown={onKeyDown}
           onTouchStart={onTouchStart}
           onTouchEnd={onTouchEnd}
-          className="flex gap-4 sm:gap-5 lg:gap-8 overflow-x-auto scroll-smooth px-[4%] sm:px-[8%] lg:px-[12%] snap-x snap-mandatory [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex gap-4 sm:gap-5 lg:gap-6 overflow-x-auto scroll-smooth px-[4%] sm:px-[8%] lg:px-[12%] snap-x snap-mandatory [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {industries.map((industry, i) => (
             <div
               key={industry.id}
               ref={(node) => (slideRefs.current[i] = node)}
-              className="w-[90%] sm:w-[78%] lg:w-[70%] shrink-0 snap-center"
+              className="w-[88%] sm:w-[72%] lg:w-[62%] shrink-0 snap-center"
             >
               <IndustrySlide industry={industry} isActive={i === index} />
             </div>
@@ -237,7 +237,7 @@ export default function IndustrySlider() {
         </div>
       </div>
 
-      <div className="mx-auto mt-8 max-w-7xl px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto mt-6 max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="flex items-center gap-5 sm:gap-6">
           <p className="min-w-fit text-sm font-medium tracking-[0.18em] text-[#0B1F4B]">
             {String(index + 1).padStart(2, "0")} — {String(total).padStart(2, "0")}

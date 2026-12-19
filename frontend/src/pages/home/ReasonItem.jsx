@@ -28,10 +28,10 @@ export default function ReasonItem({ reason, index, inView, offsetClass = "" }) 
         </div>
 
         <div className="pt-1">
-          <h3 className="text-lg sm:text-xl font-semibold leading-snug text-white">
+          <h3 className="text-xl sm:text-[22px] font-semibold leading-snug text-white">
             {reason.title}
           </h3>
-          <p className="mt-2 text-sm sm:text-[15px] leading-relaxed text-white/65 max-w-md">
+          <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-white/70 max-w-md">
             {reason.description}
           </p>
         </div>

@@ -51,11 +51,11 @@ export default function Terms() {
         keywords={["Avanza terms of service", "survey terms", "equipment rental terms"]}
       />
       <main className="bg-[#F7F7F8] mt-20">
-        <div className="mx-auto max-w-[860px] px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <div className="mx-auto max-w-[860px] px-5 py-10 sm:px-8 lg:py-14">
           <p className="text-xs sm:text-sm font-semibold tracking-[0.25em] text-[#D4A017]">
             LEGAL
           </p>
-          <h1 className="mt-4 text-4xl font-bold tracking-tight text-[#202B4A] sm:text-5xl">
+          <h1 className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]">
             Terms of Service
           </h1>
           <p className="mt-3 text-sm text-[#8A8A8A]">Last updated: October 2026</p>
@@ -63,8 +63,8 @@ export default function Terms() {
           <div className="mt-8 space-y-8 rounded border border-[#E6E6E9] bg-white p-6 sm:p-10">
             {SECTIONS.map((s) => (
               <section key={s.h}>
-                <h2 className="text-xl font-bold tracking-tight text-[#202B4A]">{s.h}</h2>
-                <p className="mt-2 text-[15px] leading-[1.8] text-[#3A3A3A]">{s.p}</p>
+                <h2 className="text-xl sm:text-[22px] font-semibold leading-snug text-[#0B1F4B]">{s.h}</h2>
+                <p className="mt-2 text-base sm:text-[17px] leading-relaxed text-slate-600">{s.p}</p>
               </section>
             ))}
           </div>
@@ -72,13 +72,13 @@ export default function Terms() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               to="/contact"
-              className="inline-flex h-11 items-center justify-center gap-2 bg-[#202B4A] px-6 text-[13px] font-bold text-white hover:bg-black"
+              className="inline-flex h-11 items-center justify-center gap-2 bg-[#202B4A] px-6 text-sm font-bold text-white hover:bg-black"
             >
               Contact Us <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
             <Link
               to="/privacy"
-              className="inline-flex h-11 items-center justify-center gap-2 border border-[#C9C9CE] bg-white px-6 text-[13px] font-semibold text-[#202B4A] hover:bg-[#F7F7F8]"
+              className="inline-flex h-11 items-center justify-center gap-2 border border-[#C9C9CE] bg-white px-6 text-sm font-semibold text-[#0B1F4B] hover:bg-[#F7F7F8]"
             >
               Read Privacy Policy
             </Link>

@@ -106,11 +106,11 @@ export default function EquipmentSection() {
                         </p>
                         <h2
                             id="equipment-heading"
-                            className="mt-4 text-3xl sm:text-4xl lg:text-[44px] font-bold leading-[1.15] text-[#0B1F4B]"
+                            className="mt-4 text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-[#0B1F4B]"
                         >
                             Professional equipment for precise fieldwork.
                         </h2>
-                        <p className="mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-slate-600">
+                        <p className="mt-5 max-w-xl text-base sm:text-[17px] leading-relaxed text-slate-600">
                             Explore reliable surveying instruments available for sale and
                             rental, selected to support accurate measurement, mapping,
                             construction, and geospatial work.
